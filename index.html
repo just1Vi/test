@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PopPulse — Новости знаменитостей и поп-культуры</title>
+    <meta name="description" content="Глянцевый онлайн‑журнал о знаменитостях и поп‑культуре: кино, музыка, мода, скандалы." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="logo">PP</div>
+          <div class="titles">
+            <h1 class="site-title">PopPulse</h1>
+            <p class="site-tagline">Знаменитости. Тренды. Драма.</p>
+          </div>
+        </div>
+        <nav class="filters" aria-label="Фильтр по категориям">
+          <button class="chip is-active" data-category="Все">Все</button>
+          <button class="chip" data-category="Кино">Кино</button>
+          <button class="chip" data-category="Музыка">Музыка</button>
+          <button class="chip" data-category="Мода">Мода</button>
+          <button class="chip" data-category="Скандалы">Скандалы</button>
+          <button class="chip" data-category="Прочее">Прочее</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-grid">
+      <section id="news-grid" class="news-grid" aria-live="polite">
+        <!-- Новости будут загружены динамически -->
+      </section>
+      <aside class="sidebar">
+        <div class="ad-vertical">
+          <a class="ad-link" href="https://alfabank.ru/?ref=pop-pulse" target="_blank" rel="noopener noreferrer" aria-label="Альфа-Банк — перейти по реферальной ссылке">
+            <img id="ad-vertical-img" src="./images/ads/alpha-vertical.png" alt="Реклама Альфа-Банка" />
+          </a>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> PopPulse</span>
+        <span class="dot">·</span>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub Pages</a>
+      </div>
+    </footer>
+
+    <!-- Лайтбокс -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Галерея изображений">
+      <button class="lightbox-btn prev" aria-label="Предыдущее изображение">‹</button>
+      <img class="lightbox-image" alt="Просмотр изображения" />
+      <button class="lightbox-btn next" aria-label="Следующее изображение">›</button>
+      <button class="lightbox-close" aria-label="Закрыть">✕</button>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
